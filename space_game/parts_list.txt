@@ -1,0 +1,30 @@
+• Arduino ATMega328 compatible board (Anything with I2C will work). I used a Diavolino:
+
+    https://shop.evilmadscientist.com/productsmenu/180
+
+• 0.91 inch 128x32 OLED module.
+
+    https://www.aliexpress.com/item/32672229793.html?spm=a2g0s.9042311.0.0.22c84c4dQxYGns
+
+• Nunchucky breakout board
+
+    https://www.adafruit.com/product/345
+    
+• Passive piezoelectric buzzer (mine came out of a Sunfoundry kit, but these are the same):
+
+    https://www.aliexpress.com/item/4000148640191.html?spm=a2g0o.productlist.0.0.75d64e62b4GLzr
+    
+• 200ohm potentiometer (optional, controls volume)
+• Breadboard
+• Jumper wires (male to male)
+• Wii or Wii U nunchuck
+• FTDI programmer. I use this one, but there's literally hundreds of variations you can get:
+    
+    https://www.amazon.com/gp/product/B00SK8LK1W/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+• Power supply for breadboard. Again, many options but this one has been awesome and it's stupid cheap.
+
+    https://www.amazon.com/gp/product/B01IUYLVFK/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+
+• MicroUSB cable (to power the power supply)
+• iPhone wall wart (again, for the power supply)
